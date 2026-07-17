@@ -25,18 +25,7 @@ export function ResultsPreview() {
           ))}
         </div>
 
-        <Reveal delay={0.1}>
-          <div className="mt-12 flex justify-center">
-            <Button
-              href="/results"
-              variant="outline"
-              size="lg"
-              dataAnalytics="results_view_click"
-            >
-              View Success Stories
-            </Button>
-          </div>
-        </Reveal>
+        
       </Container>
     </section>
   );

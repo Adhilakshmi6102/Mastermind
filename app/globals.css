@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold: #c39a5c;
-  --color-gold-light: #d8b97f;
-  --color-gold-dark: #a37f44;
-  --color-deep-black: #0a0a0a;
-  --color-ink: #111111;
-  --color-white: #ffffff;
-  --color-muted: #9a9a9a;
+  --color-gold: #9a7842;
+  --color-gold-light: #a8854a;
+  --color-gold-dark: #7a5e33;
+  --color-deep-black: #ffffff;
+  --color-ink: #f8f7f5;
+  --color-white: #1a1a1a;
+  --color-muted: #6b6b6b;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-serif: var(--font-Helvatica-san-serif), ui-serif, Georgia, sans-serif;
 }
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html {
@@ -22,21 +22,44 @@ html {
 }
 
 body {
-  background-color: var(--color-deep-black);
+  background-color: #f3f1ee;
+  background-image:
+    radial-gradient(ellipse at 20% -10%, rgba(255, 248, 240, 0.45) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 30%, rgba(0, 0, 0, 0.015) 0%, transparent 40%);
   color: var(--color-white);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.4'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 400px 400px;
+  opacity: 0.018;
+  mix-blend-mode: multiply;
+}
+
+/* Ensure page content stacks above the texture overlay */
+body > :is(main, footer) {
+  position: relative;
+  z-index: 1;
+}
+
 ::selection {
   background-color: var(--color-gold);
-  color: var(--color-deep-black);
+  color: var(--color-white);
 }
 
 :focus-visible {
   outline: 2px solid var(--color-gold);
   outline-offset: 2px;
+  outline-color: var(--color-gold);
 }
 
 @media (prefers-reduced-motion: reduce) {

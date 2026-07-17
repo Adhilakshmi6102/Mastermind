@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/lib/site";
 import { Button } from "@/components/ui/Button";
@@ -14,12 +15,15 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/5 bg-deep-black/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5 sm:px-8">
-        <Link
-          href="/"
-          className="font-serif text-xl tracking-tight text-white"
-          onClick={() => setOpen(false)}
-        >
-          GOAT<span className="text-gold">.</span>
+        <Link href="/" onClick={() => setOpen(false)}>
+          <Image
+            src="/gmm-logo.png"
+            alt="GOAT Mastermind"
+            width={68}
+            height={68}
+            className="h-31 w-auto"
+            priority
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">

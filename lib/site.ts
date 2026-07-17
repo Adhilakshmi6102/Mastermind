@@ -11,10 +11,10 @@ export const siteConfig = {
   duration: "3-Day Intensive",
   nav: [
     { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
     { label: "Mastermind", href: "/mastermind" },
     { label: "Results", href: "/results" },
     { label: "Insights", href: "/insights" },
-    { label: "About", href: "/about" },
     { label: "FAQ", href: "/faq" },
   ],
   social: {

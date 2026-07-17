@@ -7,7 +7,6 @@ import { MentorIntro } from "@/components/home/MentorIntro";
 import { MastermindPreview } from "@/components/home/MastermindPreview";
 import { OfferStack } from "@/components/home/OfferStack";
 import { BonusSection } from "@/components/home/BonusSection";
-import { VideoProof } from "@/components/home/VideoProof";
 import { ApplicationCTA } from "@/components/home/ApplicationCTA";
 
 export default function Home() {
@@ -22,7 +21,6 @@ export default function Home() {
       <MastermindPreview />
       <OfferStack />
       <BonusSection />
-      <VideoProof />
       <ApplicationCTA />
     </>
   );

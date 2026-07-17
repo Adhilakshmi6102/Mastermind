@@ -12,7 +12,7 @@ export function VideoProof() {
     <section className="border-t border-white/5 bg-ink">
       <Container className="py-20 sm:py-28">
         <SectionHeading
-          eyebrow="Video Proof"
+          
           title="Hear it from the people who lived it."
           description="Featured and supporting testimonials from GOAT Mastermind members."
         />
@@ -21,7 +21,7 @@ export function VideoProof() {
           <Reveal>
             <VideoThumbnail testimonial={primary} primary />
           </Reveal>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
+          <div className="mt-6 grid gap-5  lg:grid-cols-2">
             {supporting.map((t, i) => (
               <Reveal key={t.name} delay={i * 0.06}>
                 <VideoThumbnail testimonial={t} />
@@ -31,7 +31,7 @@ export function VideoProof() {
         </div>
 
         <Reveal delay={0.1}>
-          <div className="mt-12 flex justify-center">
+          <div className="mt-6 flex justify-center">
             <Button href="/results" variant="outline" size="lg">
               View All Results
             </Button>

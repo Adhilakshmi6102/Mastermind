@@ -62,11 +62,7 @@ export function AuthorityProblem() {
           ))}
         </div>
 
-        <Reveal delay={0.1}>
-          <p className="mt-12 max-w-2xl font-serif text-2xl text-white sm:text-3xl">
-            GOAT Mastermind is designed to change that.
-          </p>
-        </Reveal>
+       
       </Container>
     </section>
   );

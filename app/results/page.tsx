@@ -4,9 +4,10 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { Badge } from "@/components/ui/Badge";
 import { CaseStudyDetail } from "@/components/results/CaseStudyDetail";
-import { VideoProof } from "@/components/home/VideoProof";
+import { VideoThumbnail } from "@/components/results/VideoThumbnail";
 import { ApplicationCTA } from "@/components/home/ApplicationCTA";
 import { successStories } from "@/data/success-stories";
+import { testimonials } from "@/data/testimonials";
 
 export const metadata: Metadata = {
   title: "Success Stories",
@@ -50,7 +51,25 @@ export default function ResultsPage() {
         </Container>
       </section>
 
-      <VideoProof />
+      <section className="border-t border-white/5">
+        <Container className="py-20 sm:py-28">
+          <Reveal>
+            <SectionHeading
+              align="center"
+              title="Hear it from the people who lived it."
+              description="Video testimonials from GOAT Mastermind members and alumni."
+            />
+          </Reveal>
+          <div className="mt-12 grid gap-5 sm:grid-cols-2">
+            {testimonials.map((t, i) => (
+              <Reveal key={t.name} delay={i * 0.04}>
+                <VideoThumbnail testimonial={t} />
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       <ApplicationCTA />
     </>
   );

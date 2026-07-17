@@ -19,14 +19,14 @@ export function HeroSection() {
       />
       <Container className="py-20 sm:py-28 lg:py-32">
         <div className="max-w-3xl">
-          <Reveal>
+          {/* <Reveal>
             <div className="mb-6 flex flex-wrap items-center gap-3">
               <Badge>{siteConfig.edition}</Badge>
               <span className="text-xs uppercase tracking-[0.18em] text-muted">
                 {siteConfig.location} · {siteConfig.duration}
               </span>
             </div>
-          </Reveal>
+          </Reveal> */}
 
           <Reveal delay={0.05}>
             <h1 className="font-serif text-4xl leading-[1.05] text-white sm:text-5xl md:text-6xl">
